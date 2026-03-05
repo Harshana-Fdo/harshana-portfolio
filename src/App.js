@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="portfolio">
 
-      {/* NAVBAR */}
+      
       <nav className="navbar">
         <h2 className="logo">HF</h2>
         <ul>
@@ -17,7 +17,7 @@ function App() {
       </nav>
 
 
-      {/* HERO */}
+      
       <header className="hero">
         <h1>Harshana Fernando</h1>
         <p>Software Engineer | BSc (Hons) Graduate</p>
@@ -35,7 +35,7 @@ function App() {
       </header>
 
 
-      {/* ABOUT */}
+      
       <section id="about" className="section">
         <h2>About Me</h2>
         <p>
@@ -48,7 +48,7 @@ function App() {
       </section>
 
 
-      {/* SKILLS */}
+      
       <section id="skills" className="section">
         <h2>Technical Skills</h2>
 
@@ -67,7 +67,7 @@ function App() {
       </section>
 
 
-      {/* EXPERIENCE */}
+      
       <section className="section">
         <h2>Work Experience</h2>
 
@@ -84,7 +84,7 @@ function App() {
       </section>
 
 
-      {/* PROJECTS */}
+      
       <section id="projects" className="section">
         <h2>Featured Projects</h2>
 
@@ -126,7 +126,7 @@ function App() {
       </section>
 
 
-      {/* EDUCATION */}
+      
       <section className="section">
         <h2>Education</h2>
 
@@ -138,7 +138,7 @@ function App() {
       </section>
 
 
-      {/* CONTACT */}
+      
       <section id="contact" className="section">
         <h2>Contact</h2>
 
@@ -148,7 +148,7 @@ function App() {
       </section>
 
 
-      {/* FOOTER */}
+    
       <footer className="footer">
         <p>© 2026 Harshana Fernando | Software Engineer</p>
       </footer>
